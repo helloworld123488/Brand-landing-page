@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SweetTooth</title>
+    <!-- favicon logo  -->
+    <link rel="icon" type="image/png" href="cake-pics/favicon.png">
+
+    <!-- Bootstrap link -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!-- Bootstrap icon link -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+    <!-- linking css to html -->
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <!-- creating a navbar  -->
+    <nav class="navbar navbar-expand-lg bg-body">
+
+        <!-- i added padding p-4 -->
+        <div class="container-fluid p-4">
+            <!-- i replace br tag with slogan bcoz it changing the position of toggle button and dropdown toggle in center that's why changed it to span -->
+            <a class="navbar-brand h1" href="#">
+                SweetTooth <span class="small-logo-slogan small text-muted"><em>Taste Heaven</em></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+                <!-- i change me-auto to ms auto -- margin right  -->
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+
+                    <!-- me-5  adding space between component in nav About Us,Contact Us,Add to Cart and DropDownMenu -->
+                    <!-- Home -->
+                    <li class="nav-item me-5 ">
+                        <a class="nav-link active" aria-current="page" href="#home">Home</a>
+                    </li>
+
+                    <!-- About Us -->
+                    <li class="about-nav nav-item me-5">
+                        <a class="nav-link" href="#aboutus">About</a>
+                    </li>
+
+                    <!-- Contact Us -->
+                    <li class="contact-nav nav-item me-5">
+                        <a class="nav-link" href="#contactus">Contact</a>
+                    </li>
+
+
+                    <!-- Add To Cart -->
+                    <li class="cart-nav nav-item me-5">
+                        <a class="nav-link" href="#"><i class="bi bi-cart"></i></a>
+                    </li>
+
+                    <!-- Drop-Down-Menu -->
+                    <li class="nav-item dropdown me-5">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Dropdown
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Action</a></li>
+                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <!-- Search -->
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Welcome to SweetTooth</h1>
+        <p>Delicious cakes baked fresh daily, perfect for every celebration.</p>
+        <a href="#" class="btn btn-primary btn-lg">Order Now</a>
+    </section>
+
+    <!-- Home page -->
+    <!-- i added home id="home" -->
+    <section class="container my-5" id="home">
+        <h2 class="text-center mb-4">Our Bestsellers</h2>
+        <div class="row">
+            <!-- Cake 1 -->
+            <!-- mb margin and padding is 4 -->
+            <div class="col-md-3 cake-card mb-4">
+                <div class="card">
+                    <img src="cake-pics/explorerbob-almond-2629252.jpg" class="card-img-top" alt="Chocolate Truffle">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Chocolate Truffle</h5>
+                        <p class="card-text">Rich and indulgent chocolate delight.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cake 2 -->
+            <!-- mb margin and padding is 4 -->
+            <div class="col-md-3 cake-card mb-4">
+                <div class="card">
+                    <img src="cake-pics/jeunedaisy-red-velvet-cake-4905933.jpg" class="card-img-top" alt="Red Velvet">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Red Velvet</h5>
+                        <p class="card-text">Classic favorite with cream cheese frosting.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cake 3 -->
+            <!-- mb margin and padding is 4 -->
+            <div class="col-md-3 cake-card mb-4">
+                <div class="card">
+                    <img src="cake-pics/daria-yakovleva-pancakes-2139844.jpg" class="card-img-top" alt="Fruit Delight">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Fruit Delight</h5>
+                        <p class="card-text">Fresh fruits layered with soft sponge.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cake 4 -->
+            <!-- mb margin and padding is 4 -->
+            <div class="col-md-3 cake-card mb-4">
+                <div class="card">
+                    <img src="cake-pics/black-forest.jpg" class="card-img-top" alt="Black Forest">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Black Forest</h5>
+                        <p class="card-text">Chocolate sponge with cherries and cream.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <!-- blackquote is nothing but a double quote for a sentence -->
+    <div class="my-5">
+        <h2 class="text-center mb-4">What Our Customers Say</h2>
+        <blockquote class="blockquote text-center">
+            <p>"The best chocolate truffle I’ve ever had! Fresh, rich, and simply delicious."</p>
+            <footer class="blockquote-footer">Priya, Coimbatore</footer>
+        </blockquote>
+        <blockquote class="blockquote text-center">
+            <p>"Red Velvet cake was heavenly. My family loved it!"</p>
+            <footer class="blockquote-footer">Rahul, Chennai</footer>
+        </blockquote>
+    </div>
+
+    <!-- Special Offers -->
+    <div class="my-5 text-center">
+        <h2 class="mb-4">Special Offers</h2>
+        <p>Order now and get <strong>20% off</strong> on your first purchase!</p>
+        <a href="#contact" class="btn btn-primary">Order Now</a>
+    </div>
+
+    </section>
+
+    <!-- About Us -->
+    <!-- adding id to about us page -->
+    <!-- 2 partner pictures me and other person -->
+    <section id="aboutus" class="about-us">
+        <div class="container">
+            <h2 class="text-center mb-4">About Us</h2>
+            <div class="row">
+                <!-- Partner 1 -->
+                <div class="col-md-6 text-center">
+                    <img src="cake-pics/jerin.jpeg" class="jerin-img img-fluid rounded-circle mb-3" alt="Jerin">
+                    <h4>Jerin</h4>
+                    <p>Co-founder & Partner</p>
+                </div>
+                <!-- Partner 2 -->
+                <div class="col-md-6 text-center">
+                    <img src="cake-pics/adrena.jpg" class="adrena-img img-fluid rounded-circle mb-3" alt="Partner">
+                    <h4>Annie Adrena</h4>
+                    <p>Co-founder & Partner</p>
+                </div>
+            </div>
+            <p class="text-center mt-4">
+                Together, we are proud partners running our cake shop, combining creativity and passion to bring you the
+                best cakes.
+            </p>
+        </div>
+    </section>
+
+    <!-- it is a sub about us -->
+    <section class="sub-about-us container">
+        <div class="col-12 cakeshop-card mb-4">
+            <div class="card">
+                <img class="cake-shop" src="cake-pics/cakeshop.png" alt="cake shop">
+            </div>
+        </div>
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <p class="text-center">
+                    <strong>SweetTooth</strong> is more than just a name — it represents our love for all things sweet
+                    and delightful.
+                    Our brand was born from the idea that every bite of cake should bring joy and celebration.
+                </p>
+                <p class="text-center">
+                    Today, SweetTooth has grown into a trusted cake shop network across <strong>30 cities</strong> in
+                    <strong>3 countries</strong>, serving thousands of happy customers with freshly baked treats.
+                </p>
+                <p class="text-center">
+                    Our <strong>main branch in Tamil Nadu</strong> is the heart of our operations, where tradition meets
+                    innovation
+                    to craft cakes that make every occasion memorable.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- adding id to contact us -->
+    <!-- Contact Us -->
+    <section id="contactus" class="contact-us container  ">
+        <h2 class="text-center mb-5">Contact Us</h2>
+        <div class="row">
+
+            <!-- Contact Form  id="contactForm" name="name" -->
+            <div class="col-md-5">
+                <form id="contactForm">
+                    <div class="mb-3">
+                        <label for="name" class="form-label">Your Name</label>
+                        <!-- name="name" & type="name" text only used -->
+                        <input name="name" type="text" class="form-control" id="name" placeholder="Enter your name"
+                            required>
+                    </div>
+                    <div class="mb-3">
+                        <!-- name="email" -- it is for server purpose & type="email" --what kind of text is this so it is email for html -->
+                        <label for="email" class="form-label">Your Email</label>
+                        <input name="email" type="email" class="form-control" id="email" placeholder="Enter your email"
+                            required>
+                    </div>
+                    <div class="mb-3">
+                        <!-- for="message" → connects the label to the input with id="message" -->
+                        <label for="message" class="form-label">Message</label>
+                        <textarea name="message" class="form-control" id="message" rows="4"
+                            placeholder="Write your message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+
+            <!-- Contact Details -->
+            <!-- i added margin left and margin top which is ms-5 & mt-5 -->
+            <div class="col-md-6 mt-5 ms-5">
+                <h5>SweetTooth Main Branch</h5>
+                <p>Tamil Nadu, India</p>
+                <p><i class="bi bi-telephone"></i> +91 98765 43210</p>
+                <p><i class="bi bi-envelope"></i> contact@sweettooth.com</p>
+                <p><i class="bi bi-geo-alt"></i> Serving across 30 cities in 3 countries</p>
+            </div>
+        </div>
+    </section>
+    <!-- contact us dom manipulation name,email, message & submit button -->
+    <script src="./javascript-dom-codes/contact-dom.js"></script>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 SweetTooth Bakery | Follow us on
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-instagram "></i></a>
+            <a href="#"><i class="bi bi-twitter"></i></a>
+        </p>
+    </footer>
+
+
+    <!-- connecting bootstrap script link in html file -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
